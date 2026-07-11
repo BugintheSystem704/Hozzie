@@ -1,30 +1,13 @@
 gsap.registerPlugin(ScrollTrigger);
 
 
-ScrollTrigger.create({
-    trigger: "#hero",
-    start: "top top",
-    end: "center top",
-    pin: ".hero-pin-wrapper",
-    pinSpacing: false
-});
-gsap.to(".hero-gradient", {
+gsap.to(".hero-gradient, .hero-nav, .hero-text-overlay", {
     opacity: 0,
     scrollTrigger: {
         trigger: "#hero",
         start: "top top",
-        end: "center top",
+        end: "25% top",
         scrub: true,
         markers: true
-    }
-});
-gsap.to(".hero-text-overlay", {
-    opacity: 0,
-    scrollTrigger: {
-        trigger: "#hero",
-        start: "top top",
-        end: "center top",
-        scrub: true,
-        markers:true
     }
 });
