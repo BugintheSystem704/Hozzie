@@ -1,8 +1,13 @@
 #hero{
     position: relative;
     width: 100%;
-    height: calc(100vh - 72px);
+    height: 100vh;
     overflow: hidden;
+}
+.hero-pin-wrapper{
+    position: relative;
+    width: 100%;
+    height: 100%;
 }
 .hero-image{
     width: 100%;
@@ -11,23 +16,31 @@
     object-position: top;
     display: block;
 }
+.hero-gradient{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0));
+}
+
 .hero-text-overlay{
     position: absolute;
     bottom: 0;
     left: 0;
     width: 100%;
     padding: 80px 20px 40px;
-    background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0));
     text-align: center;
 }
 .hero-title, .hero-subtitle{
     color: white;
 }
-.shop-now{
+.shop-now-btn{
     background-color: #1a1a1aea;
     color: white;
     border: none;
-    padding: 6px 40px;
+    padding: 9px 38px;
     font-size: 15px;
     font-weight: 600;
     letter-spacing: 1px;
@@ -35,5 +48,9 @@
     transition: background-color 0.3s ease;
 }
 .shop-now:hover{
-    background-color: #000000;
+    background-color: #000;
+}
+#about, #products{
+    min-height: 100vh;
+    background-color: #f0f0f0;
 }
