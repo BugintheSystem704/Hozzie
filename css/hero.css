@@ -1,12 +1,6 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 #hero{
     position: relative;
-    height: 150vh;
-    
+    height: 180vh;
 }
 .hero-pin-wrapper{
     position: sticky;
@@ -33,7 +27,8 @@
 }
 .hero-nav{
     position: absolute;
-    background-color: azure;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
     top: 0;
     left: 0;
     width: 100%;
@@ -41,7 +36,7 @@
     display: flex;
     align-items: center;
     padding: 20px;
-    color: gray;
+    color:#f5f5f5;;
 }
 
 .menu-icon{
@@ -83,7 +78,48 @@
 .shop-now-btn:hover{
     background-color: #000;
 }
-#about, #products{
-    min-height: 100vh;
-    background-color: #f0f0f0;
+.about-content, .customize-content{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 20%;
+    opacity: 0;
+    z-index: 2;
+}
+.about-content{
+    left: 5%;
+    transform: translateX(-100px);
+}
+.customize-content{
+    right: 5%;
+    transform: translateX(100px);
+}
+.about-content h2, .customize-content h2{
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: white;
+}
+.about-content p, .customize-content p{
+    font-size: 15px;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.85);
+}
+.about-content::before, .customize-content::before{
+    content: "";
+    position: absolute;
+    top: -20px;
+    bottom: -20px;
+    width: 160%;
+    z-index: -1;
+}
+.about-content::before{
+    left: -30%;
+    background: linear-gradient(to right, rgba(0,0,0,0.3), rgba(0, 0, 0, 0));
+}
+.customize-content::before{
+    right: -30%;
+    background: linear-gradient(to left, rgba(0,0,0,0.3), rgba(0,0,0,0));
 }
