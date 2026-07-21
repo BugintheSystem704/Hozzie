@@ -39,22 +39,22 @@
     color:#f5f5f5;;
 }
 
-.menu-icon{
+.hero-nav .menu-icon{
     flex: 1;
 }
-.logo{
+.hero-nav .logo{
     flex: 1;
     text-align: center;
     font-size: 28px;
     font-weight: bold;
 }
-.profile-icon{
+.hero-nav .profile-icon{
     flex: 1;
     text-align: right;
 }
 .hero-text-overlay{
     position: absolute;
-    top: calc(100vh - 130px);
+    top: calc(100vh - 130px); /*fix it , make it from bottom */
     left: 0;
     width: 100%;
     z-index: 2;

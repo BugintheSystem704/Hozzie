@@ -6,8 +6,7 @@ gsap.to(".hero-gradient, .hero-nav, .hero-text-overlay", {
         trigger: "#hero",
         start: "top top",
         end: "20% top",
-        scrub: true,
-        markers: true
+        scrub: true
     }
 });
 gsap.to(".about-content", {
@@ -17,8 +16,7 @@ gsap.to(".about-content", {
         trigger: "#hero",
         start: "17% top",
         end: "40% top",
-        scrub: true,
-        markers:true
+        scrub: true
     }
 });
 
