@@ -192,3 +192,9 @@
     color: inherit;
     display: block;
 }
+.product-description{
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
