@@ -3,8 +3,10 @@ let currentProductId = null;
 
 import { db } from './firebase-config.js';
 import { doc, getDoc } from "https://www.gstatic.com/firebasejs/12.16.0/firebase-firestore.js";
+import { getCart, saveCart, waitForAuthReady } from './cart-utils.js';
 
 async function loadProduct() {
+    await waitForAuthReady();
     const urlParams = new URLSearchParams(window.location.search);
     const productId = urlParams.get('id');
 
@@ -99,22 +101,14 @@ qtyMinus.addEventListener('click', function() {
 });
 
 
-function getCart() {
-    const cartData = localStorage.getItem('cart');
-    return cartData ? JSON.parse(cartData) : [];
-}
-
-function saveCart(cart) {
-    localStorage.setItem('cart', JSON.stringify(cart));
-}
 
 
-function addToCart() {
+async function addToCart() {
     const selectedSizeBtn = document.querySelector('.size-btn.active');
     const size = selectedSizeBtn.textContent;
     const quantity = parseInt(qtyValue.textContent);
 
-    const cart = getCart();
+    const cart = await getCart();
 
     const existingItem = cart.find(function(item) {
         return item.id === currentProductId && item.size === size;
@@ -133,11 +127,11 @@ function addToCart() {
         });
     }
 
-    saveCart(cart);
+    await saveCart(cart);
 }
 
-document.querySelector('.btn-primary').addEventListener('click', function() {
-    addToCart();
+document.querySelector('.btn-primary').addEventListener('click', async function() {
+    await addToCart();
     const btn = document.querySelector('.btn-primary');
     btn.textContent = 'Added ✓';
     setTimeout(function() {
@@ -145,7 +139,7 @@ document.querySelector('.btn-primary').addEventListener('click', function() {
     }, 1500);
 });
 
-document.querySelector('.btn-secondary').addEventListener('click', function() {
-    addToCart();
+document.querySelector('.btn-secondary').addEventListener('click', async function() {
+    await addToCart();
     window.location.href = 'cart.html';
 });

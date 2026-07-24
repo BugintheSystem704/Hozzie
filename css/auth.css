@@ -1,0 +1,56 @@
+.auth-page{
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+.auth-box{
+    width: 100%;
+    max-width: 380px;
+}
+.auth-title{
+    font-size: 26px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+#auth-form input{
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    font-family: inherit;
+}
+.auth-error{
+    color: #c0392b;
+    font-size: 13px;
+    min-height: 18px;
+    margin-bottom: 8px;
+}
+.auth-divider{
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+    margin: 16px 0;
+}
+.btn-google{
+    width: 100%;
+    padding: 12px;
+    background: white;
+    border: 1px solid #1a1a1a;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+}
+.auth-toggle{
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+    color: #666;
+}
+.auth-toggle a{
+    color: #1a1a1a;
+    font-weight: 600;
+    margin-left: 4px;
+}

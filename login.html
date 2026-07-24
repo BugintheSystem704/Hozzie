@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | Hozzie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+    <nav class="site-nav">
+        <div class="menu-icon">--</div>
+        <div class="logo">HOZZIE</div>
+        <div class="profile-icon">(o)</div>
+    </nav>
+
+    <main class="auth-page">
+        <div class="auth-box">
+            <h1 class="auth-title" id="auth-title">Sign In</h1>
+
+            <form id="auth-form">
+                <input type="email" id="email-input" placeholder="Email" required maxlength="254">
+                <input type="password" id="password-input" placeholder="Password" required minlength="6">
+                <p class="auth-error" id="auth-error"></p>
+                <button type="submit" class="btn-primary" id="submit-btn">Sign In</button>
+            </form>
+
+            <div class="auth-divider">or</div>
+
+            <button class="btn-google" id="google-btn">Continue with Google</button>
+
+            <p class="auth-toggle">
+                <span id="toggle-text">Don't have an account?</span>
+                <a href="#" id="toggle-link">Sign Up</a>
+            </p>
+        </div>
+    </main>
+
+    <script type="module" src="js/auth.js"></script>
+</body>
+</html>

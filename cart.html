@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | Hozzie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+    <nav class="site-nav">
+        <div class="menu-icon">--</div>
+        <div class="logo">HOZZIE</div>
+        <div class="profile-icon">(o)</div>
+    </nav>
+
+    <main class="cart-page">
+        <h1 class="cart-title">Your Cart</h1>
+
+        <div class="cart-items" id="cart-items">
+            <!-- cart items will be inserted here by JavaScript -->
+        </div>
+
+        <p class="cart-empty-message" id="empty-message">Your cart is empty.</p>
+
+        <div class="cart-summary">
+            <div class="cart-total-row">
+                <span>Total</span>
+                <span id="cart-total">₹0</span>
+            </div>
+            <button class="btn-primary" id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </main>
+
+    <script type="module" src="js/cart.js"></script>
+</body>
+</html>
