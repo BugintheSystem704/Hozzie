@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Hozzie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/product.css">
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+    <nav class="site-nav">
+        <div class="menu-icon">--</div>
+        <div class="logo">HOZZIE</div>
+        <div class="profile-icon">(o)</div>
+    </nav>
+
+    <main class="checkout-page">
+        <a href="cart.html" class="back-to-cart">← Back to Cart</a>
+        <h1 class="checkout-title">Checkout</h1>
+        <p class="checkout-subtitle">Almost there! Fill in your details to complete your order.</p>
+
+        <div class="checkout-layout">
+            <div class="checkout-form-section">
+                <h2 class="section-heading">Contact & Delivery</h2>
+                <p class="section-subtext">We'll use this information to keep you updated about your order.</p>
+
+                <form id="checkout-form">
+                    <label for="name-input">Full Name</label>
+                    <input type="text" id="name-input" placeholder="Enter your full name" required>
+
+                    <label for="email-input">Email</label>
+                    <input type="email" id="email-input" placeholder="you@example.com" required maxlength="254">
+
+                    <label for="phone-input">Phone Number</label>
+                    <input type="tel" id="phone-input" placeholder="+91 98765 43210" required maxlength="10">
+
+                    <label for="address-input">Address</label>
+                    <textarea id="address-input" placeholder="House no., Building, Street, Area, Landmark" required></textarea>
+
+                    <div class="input-row">
+                        <div class="input-col">
+                            <label for="city-input">City</label>
+                            <input type="text" id="city-input" placeholder="Enter your city" required>
+                        </div>
+                        <div class="input-col">
+                            <label for="pincode-input">Pincode</label>
+                            <input type="text" id="pincode-input" placeholder="Enter pincode" required maxlength="6">
+                        </div>
+                    </div>
+
+                    <label class="save-info-checkbox">
+                        <input type="checkbox" id="save-info-checkbox" checked>
+                        Save this information for next time
+                    </label>
+                </form>
+            </div>
+
+            <div class="checkout-summary-section">
+                <h2 class="section-heading">Order Summary</h2>
+                <p class="section-subtext" id="item-count-text"></p>
+
+                <div class="checkout-items" id="checkout-items"></div>
+
+                <div class="checkout-total-row">
+                    <span>Total</span>
+                    <span id="checkout-total">₹0</span>
+                </div>
+
+                <h2 class="section-heading">Payment Method</h2>
+                <div class="payment-options">
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="online" checked>
+                        <span class="radio-circle"></span>
+                        <span class="payment-text">
+                            <strong>Pay Online (UPI / Card)</strong>
+                            <small>UPI, Credit Card, Debit Card, Net Banking</small>
+                        </span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="cod">
+                        <span class="radio-circle"></span>
+                        <span class="payment-text">
+                            <strong>Cash on Delivery</strong>
+                            <small>Pay when your order is delivered</small>
+                        </span>
+                    </label>
+                </div>
+
+                <div class="trust-row">
+                    <div class="trust-item">
+                        <span class="trust-icon">🔒</span>
+                        <div>
+                            <strong>Secure Payment</strong>
+                            <small>Your data is safe</small>
+                        </div>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">🚚</span>
+                        <div>
+                            <strong>COD Available</strong>
+                            <small>Pay at your doorstep</small>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="checkout-error" id="checkout-error"></p>
+                <button type="submit" form="checkout-form" class="btn-primary" id="place-order-btn">Place Order →</button>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="js/checkout.js"></script>
+</body>
+</html>
